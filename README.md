@@ -1,0 +1,5 @@
+TP Prolog – Méthodologie de Programmation – SWI Prolog
+
+Réalisé par Boubetra Nihad – Groupe 6 du groupe TP2
+
+Ce dépôt rassemble mes solutions en SWI-Prolog aux quatre exercices du TP de Méthodologie de Programmation. L’idée directrice est d’écrire des programmes lisibles, séparant la logique des problèmes de leur affichage, puis de valider chaque résultat par des tests simples (unicité, vérifications de propriétés, mesures de temps). Le dépôt contient quatre fichiers principaux : vacances.pl (CSP “vacances”), tv.pl (grille télé), magique.pl (carrés magiques d’ordre impair par méthode siamoise) et diabolique.pl (carrés « diaboliques » pandiagonaux avec CLP(FD)). Chaque fichier est autonome : il expose des prédicats de résolution et des prédicats d’affichage pour obtenir un rendu propre dans le terminal.
